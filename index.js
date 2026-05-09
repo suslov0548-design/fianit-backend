@@ -9,9 +9,7 @@ const jwt = require('jsonwebtoken');
 const prisma = new PrismaClient();
 const app = express();
 app.use(express.json());
-app.use(cors({
-  origin: 'https://github.com/suslov0548-design'  // ← впишите свой логин на GitHub
-}));
+app.use(cors());
 
 const JWT_SECRET = process.env.JWT_SECRET || 'supersecretkey123';
 
